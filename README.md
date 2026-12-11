@@ -35,6 +35,20 @@
   
 I’m a gamer at heart—DayZ, GTA V, Ghost of Tsushima, SESSION Skate Sim, you name it—and I live for music, always spinning tracks on Spotify, creating my own works or attending concerts or festivals. My creative spark extends to projection mapping, music production, and even CAD and other Digital Designs, all fueled by a relentless curiosity and a DIY ethos.</p>
 
+<h3 align="left">What I build :</h3>
+
+<p align="left">Apps, firmware and 3D worlds, all under the CAK3D_Creations banner. Everything lives on the hub:</p>
+
+<p align="left">
+  <a href="https://cak3dcreations.vercel.app"><b>🧰 CAK3D_Creations hub</b></a> — 35+ builds: RF &amp; ESP32 firmware (Flocked Up, MaurCAK3D, wtBLEep, Flying Flocks), field tools (Shelf &amp; Stock, Home Inventory, MapPI3, Arachnotes), games &amp; pets (Scanimal, Pokédex, CYD Buddy), ZeeT Chat, CAK3Dmap, NostalgiaVue and more<br>
+  <a href="https://real-cak3d.github.io/platform-of-things/"><b>🏕️ Platform of Things</b></a> · <a href="https://cak3d-truck.vercel.app"><b>🛻 Tiny Truck</b></a> · <a href="https://cak3d-pc.vercel.app"><b>🖥️ 3D PC</b></a> · <a href="https://cak3dhole.vercel.app"><b>🕳️ CAK3Dhole</b></a> · <a href="https://thezen.vercel.app"><b>🪨 theZen</b></a> — explore my stuff in 3D<br>
+  Built for <b>Web</b>, <b>Android</b>, <b>Windows / Mac / Linux</b>, <b>Raspberry Pi</b>, <b>ESP32</b> and <b>Discord</b> · hosted on Vercel, GitHub Pages, Supabase, Tailscale and Nitrado
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,c,cpp,html,css,bash,powershell,nodejs,react,vite,nextjs,threejs,tailwind,supabase,mongodb,vercel,githubactions,raspberrypi,arduino,discordjs,unity,unreal&perline=13" alt="languages and tools" />
+</p>
+
 <h3 align="left">HOBBIES :</h3>
 
 <p align="left">Life’s too short to stick to one lane. Here’s what fuels my fire:
